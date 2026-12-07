@@ -68,7 +68,7 @@ impl Frequency {
             Self::Yearly => 1.year(),
         };
 
-        let modified = modified.to_zoned(TimeZone::UTC);
+        let modified = modified.to_zoned_datetime(TimeZone::UTC);
         modified
             .checked_add(period)
             .ok()

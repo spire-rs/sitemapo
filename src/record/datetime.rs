@@ -2,7 +2,7 @@
 
 use jiff::civil::{Date, DateTime};
 use jiff::tz::TimeZone;
-use jiff::{Timestamp, Zoned};
+use jiff::{Timestamp, ZonedDateTime};
 
 /// Parses a [W3C Datetime] value: a year, a month, a date, or a date with a
 /// time in minutes, seconds or fractions of a second.
@@ -24,10 +24,10 @@ pub fn parse(value: &str) -> Option<Timestamp> {
     };
 
     datetime
-        .to_zoned(TimeZone::UTC)
+        .to_zoned_datetime(TimeZone::UTC)
         .ok()
         .as_ref()
-        .map(Zoned::timestamp)
+        .map(ZonedDateTime::timestamp)
 }
 
 #[cfg(test)]
