@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking:** upgraded `jiff` to 1.1. The re-exported `jiff` crate and the
+  `Timestamp` values in `Entry`, `Sitemap`, `News` and `Video` now come from
+  jiff 1.x.
+
 ## [0.3.0] - 2026-10-21
 
 ### Added
